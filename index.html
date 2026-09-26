@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zohiashi | 真皮复古休闲运动鞋原创品牌 - 泉州有贝科技有限公司</title>
+<meta name="description" content="Zohiashi（泉州有贝科技有限公司）是专注极训休闲鞋的真皮复古休闲运动鞋原创品牌。品牌以释放双脚束缚感为核心理念，采用头层真皮鞋面、薄底贴地设计，配套自研抗疲劳有氧鞋垫，主打无束缚、灵活自如、久走不累的穿着体验。Zohiashi已取得商标注册、外观设计专利、鞋款作品著作权、侧边图形著作权等多项自主知识产权保护，从楦型研究、产品测试到专利申请全程自主完成。目前首款极训休闲鞋设计定稿，正在对接供应链量产。品牌隶属泉州有贝科技有限公司，秉承提升民族素质、促进经济发展、推动社会进步的企业宗旨，致力于打造穿越潮流周期、长久耐穿的原创休闲鞋产品，服务通勤、逛街、轻运动等日常场景。联系电话与微信：18876486194，商务邮箱：youbie886687@163.com。">
+<meta name="keywords" content="Zohiashi,极训休闲鞋,真皮休闲鞋,抗疲劳有氧鞋垫,泉州有贝科技,原创休闲鞋品牌,无束缚休闲鞋">
+<meta property="og:title" content="Zohiashi | 真皮复古休闲运动鞋原创品牌">
+<meta property="og:description" content="释放双脚束缚感，打造灵活自如的极训休闲鞋。泉州有贝科技有限公司旗下原创鞋履品牌。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zohiashi.com">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23E85D2A' font-family='Arial' font-weight='bold'>Z</text></svg>">
+<style>
+  :root {
+    --bg: #0f0f0f;
+    --bg-alt: #1a1a1a;
+    --bg-card: #222222;
+    --text: #f0f0f0;
+    --text-dim: #999999;
+    --accent: #E85D2A;
+    --accent-soft: #ff7a4d;
+    --green: #1B5E3A;
+    --border: #333333;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+  /* ===== HERO ===== */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(ellipse at 70% 30%, #2a1a10 0%, var(--bg) 60%);
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%;
+    width: 800px; height: 800px;
+    background: radial-gradient(circle, rgba(232,93,42,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-inner { position: relative; z-index: 1; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; }
+  .brand-label { font-size: 14px; letter-spacing: 4px; color: var(--accent); text-transform: uppercase; margin-bottom: 16px; }
+  .hero h1 {
+    font-size: clamp(48px, 8vw, 96px);
+    font-weight: 900;
+    letter-spacing: -2px;
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .hero h1 span { color: var(--accent); }
+  .company { font-size: 18px; color: var(--text-dim); margin-bottom: 24px; }
+  .tagline {
+    font-size: clamp(20px, 2.5vw, 28px);
+    font-weight: 300;
+    color: var(--text);
+    border-left: 3px solid var(--accent);
+    padding-left: 20px;
+    margin-bottom: 32px;
+  }
+  .hero-meta { display: flex; gap: 32px; flex-wrap: wrap; }
+  .hero-meta div { font-size: 14px; color: var(--text-dim); }
+  .hero-meta b { display: block; color: var(--text); font-size: 16px; margin-top: 2px; }
+  .hero-img { width: 100%; height: auto; border-radius: 8px; filter: drop-shadow(0 20px 40px rgba(0,0,0,0.5)); }
+
+  /* ===== SECTIONS ===== */
+  section { padding: 100px 0; }
+  section:nth-child(even) { background: var(--bg-alt); }
+  .section-label { font-size: 13px; letter-spacing: 3px; color: var(--accent); text-transform: uppercase; margin-bottom: 12px; }
+  .section-title { font-size: clamp(28px, 4vw, 42px); font-weight: 800; margin-bottom: 16px; line-height: 1.2; }
+  .section-desc { font-size: 17px; color: var(--text-dim); max-width: 640px; margin-bottom: 48px; }
+
+  /* PRODUCT */
+  .product-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .product-card {
+    background: var(--bg-card);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+  .product-card img { width: 100%; display: block; }
+  .product-card .info { padding: 24px; }
+  .product-card h3 { font-size: 20px; margin-bottom: 8px; }
+  .product-card p { color: var(--text-dim); font-size: 15px; }
+  .product-single { margin-top: 24px; background: var(--bg-card); border-radius: 12px; overflow: hidden; border: 1px solid var(--border); display: grid; grid-template-columns: 1fr 1fr; }
+  .product-single img { width: 100%; height: 100%; object-fit: cover; }
+  .product-single .info { padding: 40px; display: flex; flex-direction: column; justify-content: center; }
+  .feature-list { list-style: none; margin-top: 16px; }
+  .feature-list li { padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 15px; color: var(--text-dim); }
+  .feature-list li:last-child { border-bottom: none; }
+  .feature-list li b { color: var(--text); margin-right: 8px; }
+
+  /* IP CARDS */
+  .ip-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+  .ip-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 28px;
+    border-top: 3px solid var(--accent);
+  }
+  .ip-card .type { font-size: 12px; letter-spacing: 2px; color: var(--accent); text-transform: uppercase; margin-bottom: 8px; }
+  .ip-card h4 { font-size: 17px; margin-bottom: 12px; }
+  .ip-card .number { font-family: "SF Mono", Consolas, monospace; font-size: 13px; color: var(--text-dim); word-break: break-all; background: rgba(255,255,255,0.04); padding: 10px 12px; border-radius: 6px; }
+
+  /* STATUS */
+  .status-box {
+    background: linear-gradient(135deg, var(--green) 0%, #0f3d24 100%);
+    border-radius: 16px;
+    padding: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+  .status-box .status-text h3 { font-size: 28px; margin-bottom: 8px; }
+  .status-box .status-text p { color: rgba(255,255,255,0.8); font-size: 15px; max-width: 480px; }
+  .status-badge {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  /* MISSION */
+  .mission-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .mission-item { text-align: center; padding: 40px 20px; }
+  .mission-item .num { font-size: 48px; font-weight: 900; color: var(--accent); opacity: 0.3; line-height: 1; margin-bottom: 16px; }
+  .mission-item h3 { font-size: 22px; font-weight: 700; }
+
+  /* CONTACT */
+  .contact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .contact-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 32px;
+    text-align: center;
+  }
+  .contact-card .icon { font-size: 28px; margin-bottom: 12px; }
+  .contact-card .label { font-size: 13px; color: var(--text-dim); margin-bottom: 8px; }
+  .contact-card .value { font-size: 20px; font-weight: 700; color: var(--text); word-break: break-all; }
+  .contact-card a { color: var(--accent); text-decoration: none; }
+
+  /* STORE */
+  .store-img { width: 100%; border-radius: 12px; margin-top: 32px; display: block; }
+
+  /* FOOTER */
+  footer { background: #0a0a0a; padding: 40px 0; text-align: center; color: var(--text-dim); font-size: 13px; }
+  footer .fname { font-size: 16px; color: var(--text); font-weight: 700; margin-bottom: 8px; letter-spacing: 2px; }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .hero { min-height: auto; padding: 80px 0; }
+    .hero-inner { grid-template-columns: 1fr; }
+    .product-grid { grid-template-columns: 1fr; }
+    .product-single { grid-template-columns: 1fr; }
+    .mission-grid { grid-template-columns: 1fr; gap: 0; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .status-box { flex-direction: column; text-align: center; }
+    section { padding: 60px 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <div class="container hero-inner">
+    <div>
+      <div class="brand-label">Original Footwear Brand</div>
+      <h1>Zohi<span>ashi</span></h1>
+      <div class="company">泉州有贝科技有限公司</div>
+      <p class="tagline">真皮复古休闲运动鞋原创品牌<br>释放双脚束缚感，让每一步都灵活自如</p>
+      <div class="hero-meta">
+        <div>核心产品<b>极训休闲鞋</b></div>
+        <div>配套技术<b>抗疲劳有氧鞋垫</b></div>
+        <div>品牌阶段<b>设计定稿 · 供应链对接中</b></div>
+      </div>
+    </div>
+    <div>
+      <img src="hero-green.png" alt="Zohiashi 极训休闲鞋 绿色金标款" class="hero-img">
+    </div>
+  </div>
+</header>
+
+<!-- ===== PRODUCT ===== -->
+<section id="product">
+  <div class="container">
+    <div class="section-label">Product</div>
+    <h2 class="section-title">极训休闲鞋</h2>
+    <p class="section-desc">用专业训练鞋的轻量、贴地与灵活性标准，做一双日常能穿的真皮休闲鞋。不追潮流，只追求双脚在行走中的自由与舒展。</p>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="colors-231.png" alt="Zohiashi 极训休闲鞋 蓝红绿三色款">
+        <div class="info">
+          <h3>多色系列</h3>
+          <p>宝蓝、正红、墨绿等多色真皮可选，经典 V 形侧边标识，简约线条百搭不挑人。</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="colors-230.png" alt="Zohiashi 极训休闲鞋 浅绿军绿棕三色款">
+        <div class="info">
+          <h3>自然色系</h3>
+          <p>浅柠、军绿、焦糖棕，低饱和度配色，通勤、休闲、轻运动场景均适配。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-single">
+      <img src="on-foot.jpg" alt="Zohiashi 极训休闲鞋 上脚效果">
+      <div class="info">
+        <h3 style="font-size:24px;margin-bottom:8px;">设计要点</h3>
+        <ul class="feature-list">
+          <li><b>头层真皮</b>柔软贴合，久穿不磨脚</li>
+          <li><b>薄底贴地</b>走路有反馈，不笨重</li>
+          <li><b>前掌自由</b>脚趾自然屈伸，无束缚感</li>
+          <li><b>配套鞋垫</b>自研抗疲劳有氧鞋垫，久走不累</li>
+        </ul>
+      </div>
+    </div>
+
+    <img src="insole.jpg" alt="Zohiashi 抗疲劳有氧鞋垫" class="store-img" style="margin-top:24px;">
+  </div>
+</section>
+
+<!-- ===== IP / CERTIFICATIONS ===== -->
+<section id="ip">
+  <div class="container">
+    <div class="section-label">Intellectual Property</div>
+    <h2 class="section-title">自主知识产权</h2>
+    <p class="section-desc">从商标注册、外观设计专利到作品著作权，每一步研发都受法律保护，确保产品为原创设计而非跟款抄袭。</p>
+
+    <div class="ip-grid">
+      <div class="ip-card">
+        <div class="type">商标注册</div>
+        <h4>Zohiashi 品牌商标（一）</h4>
+        <div class="number">TMZC85566566D01T251229</div>
+      </div>
+      <div class="ip-card">
+        <div class="type">商标注册</div>
+        <h4>Zohiashi 品牌商标（二）</h4>
+        <div class="number">TWZC85585108D01T251229</div>
+      </div>
+      <div class="ip-card">
+        <div class="type">外观设计专利</div>
+        <h4>极训休闲鞋 外观专利</h4>
+        <div class="number">ZL202530365747.6</div>
+      </div>
+      <div class="ip-card">
+        <div class="type">作品著作权</div>
+        <h4>作品名称：极训休闲鞋</h4>
+        <div class="number">2025-F-00454716</div>
+      </div>
+      <div class="ip-card">
+        <div class="type">图形著作权</div>
+        <h4>鞋左右边侧图形作品</h4>
+        <div class="number">国作登字 2018-F-00657064</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STATUS ===== -->
+<section id="status">
+  <div class="container">
+    <div class="section-label">Current Stage</div>
+    <h2 class="section-title">品牌阶段</h2>
+    <p class="section-desc">慢工出细活，每一步都扎实推进。</p>
+
+    <div class="status-box">
+      <div class="status-text">
+        <h3>设计定稿，供应链对接中</h3>
+        <p>极训休闲鞋楦型、材料、结构已完成多轮测试验证，知识产权全部落地，目前正在对接优质供应链推进量产。</p>
+      </div>
+      <div class="status-badge">Coming Soon</div>
+    </div>
+
+    <img src="storefront.jpg" alt="Zohiashi 品牌门店设计效果图" class="store-img">
+  </div>
+</section>
+
+<!-- ===== MISSION ===== -->
+<section id="mission">
+  <div class="container">
+    <div class="section-label">Our Mission</div>
+    <h2 class="section-title">有贝宗旨</h2>
+    <div class="mission-grid">
+      <div class="mission-item">
+        <div class="num">01</div>
+        <h3>提升民族素质</h3>
+      </div>
+      <div class="mission-item">
+        <div class="num">02</div>
+        <h3>促进经济发展</h3>
+      </div>
+      <div class="mission-item">
+        <div class="num">03</div>
+        <h3>推动社会进步</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="container">
+    <div class="section-label">Contact</div>
+    <h2 class="section-title">联系我们</h2>
+    <p class="section-desc">供应链合作、渠道洽谈、产品咨询，欢迎随时联系。</p>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="label">电话 / 有贝</div>
+        <div class="value"><a href="tel:18876486194">18876486194</a></div>
+      </div>
+      <div class="contact-card">
+        <div class="label">微信</div>
+        <div class="value">18876486194</div>
+      </div>
+      <div class="contact-card">
+        <div class="label">邮箱</div>
+        <div class="value"><a href="mailto:youbie886687@163.com">youbie886687@163.com</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="fname">ZOHIASHI</div>
+    <p>泉州有贝科技有限公司 &copy; 2026 版权所有</p>
+    <p style="margin-top:8px;">真皮复古休闲运动鞋原创品牌 · 极训休闲鞋</p>
+  </div>
+</footer>
+
+</body>
+</html>
